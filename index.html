@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        #menu{
+            background: rgb(72, 72, 227);
+            padding: 15px;
+        }
+        #lista{
+            list-style: none;
+            background: rgb(150, 184, 231);
+            position: absolute;
+            margin: 0;
+            padding: 5px 10px;
+            display: none;
+
+        }
+    </style>
+</head>
+<body>
+    <div id="menu">
+        <button id="btn">Menu</button>
+     <ul id="lista">
+        <li>Compras</li>
+        <li>Produtos</li>
+        <li>Cadastros</li>
+
+    </ul>
+    </div>
+    <script>
+        const btn = document.getElementById("btn");
+        btn.onclick = () =>{
+            const lista = document.getElementById("lista");
+            if(lista.style.display == "none"){
+                lista.style.display ="block";
+            } else {
+                lista.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
